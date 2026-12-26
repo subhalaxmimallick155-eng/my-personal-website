@@ -1,0 +1,103 @@
+
+/* Task 2 - Registration Form */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+}
+
+h1 {
+    text-align: center;
+    color: #831843;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+form {
+    width: 90%;
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+fieldset {
+    border: 2px solid #ec4899;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+legend {
+    color: #9d174d;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    color: #701a75;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1.5px solid #f0abfc;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #fdf4ff;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #c026d3;
+    background-color: white;
+}
+
+input[type="radio"] {
+    accent-color: #db2777;
+    margin: 10px;
+}
+
+button {
+    display: block;
+    margin: 25px auto 0;
+    padding: 13px 40px;
+    background: linear-gradient(90deg, #db2777, #9333ea);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #831843;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    form {
+        width: 100%;
+        padding: 15px;
+    }
+}

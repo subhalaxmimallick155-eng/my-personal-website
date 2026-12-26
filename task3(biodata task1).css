@@ -1,0 +1,82 @@
+
+/* BIODATA PAGE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #839479, #fbc2eb);
+    min-height: 100vh;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #6352c2;
+    font-size: 42px;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 4px #df4e10;
+    margin-bottom: 40px;
+}
+
+/* Biodata Table */
+table {
+    width: 75%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: rgba(162, 27, 153, 0.897);
+    box-shadow: 0 8px 25px rgb(111, 13, 13);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Table Heading */
+th {
+    background-color: #6f56aa;
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* Table Data */
+td {
+    background-color: #f3e8ff;
+    color: #7f09d9;
+    padding: 20px;
+    font-size: 19px;
+}
+
+/* Borders */
+th, td {
+    border: 2px solid #855192;
+}
+
+/* Alternate Colour */
+tr:nth-child(even) td {
+    background-color: #e7be0c40;
+}
+
+/* Hover Effect */
+tr:hover td {
+    background-color: #3d3b42;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    th, td {
+        padding: 10px 5px;
+        font-size: 14px;
+    }
+}
